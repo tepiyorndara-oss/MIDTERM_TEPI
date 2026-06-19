@@ -305,7 +305,7 @@ document.addEventListener("DOMContentLoaded", function () {
         loginForm.addEventListener("submit", function (e) {
             e.preventDefault(); 
             
-            alert("Sign In Successful! Welcome back to AURA SKIN.");
+            alert("Sign In Successful! Welcome back to SEAN SKIN.");
             
             const signInModalElement = document.getElementById('SignInModal');
             if (signInModalElement) {
