@@ -1,0 +1,589 @@
+/* ==========================================================================
+   1. THEME VARIABLES (ប្រព័ន្ធគ្រប់គ្រងពណ៌ Day/Night)
+   ========================================================================== */
+:root {
+    --bg-primary: #fbfbfc;
+    --bg-card: #ffffff;
+    --bg-light-accent: #f7f3ef; 
+    --text-primary: #333333;
+    --text-muted: #6c757d;
+    --border-color: #e0e0e0;
+    --navbar-bg: #ffffff;
+    --input-bg: #ffffff;
+    --hero-overlay: linear-gradient(rgba(255, 255, 255, 0.6), rgba(247, 243, 239, 0.8));
+}
+
+[data-theme="dark"] {
+    --bg-primary: #121212;          
+    --bg-card: #1e1e1e;             
+    --bg-light-accent: #1a1613;     
+    --text-primary: #f5f5f5;        
+    --text-muted: #a0a0a0;          
+    --border-color: #333333;
+    --navbar-bg: #1e1e1e;
+    --input-bg: #252525;
+    --hero-overlay: linear-gradient(rgba(18, 18, 18, 0.7), rgba(26, 22, 19, 0.9));
+}
+
+/* ===================================
+   2. BASE & TYPOGRAPHY SETUP
+   ===================================*/
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-primary) !important;
+    color: var(--text-primary) !important;
+    transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+.font-serif {
+    font-family: 'Playfair Display', georgia, serif;
+}
+
+/* ===================================
+   3. HEADER & NAVIGATION 
+   =================================== */
+.navbar {
+    background-color: var(--navbar-bg) !important;
+    border-bottom: 1px solid var(--border-color) !important;
+    transition: background-color 0.4s ease;
+}
+
+.navbar-brand {
+    font-family: 'Playfair Display', georgia, serif;
+    letter-spacing: 2px;
+    color: var(--text-primary) !important;
+}
+.nav-link {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--text-primary) !important;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover, #theme-toggle:hover {
+    color: #a38a75 !important; 
+}
+
+#theme-toggle {
+    color: var(--text-primary) !important;
+
+    transition: transform 0.3s ease, color 0.4s ease;
+}
+
+.navbar-toggler-icon {
+    filter: invert(0);
+}
+[data-theme="dark"] .navbar-toggler-icon {
+    filter: invert(1) !important;
+}
+#theme-toggle:hover {
+    transform: rotate(15deg);
+}
+
+.icon-cart-bag {
+    color: var(--text-primary) !important;
+}
+
+
+[data-theme="dark"] .text-muted,
+[data-theme="dark"] .text-hero-sub,
+[data-theme="dark"] .text-hero-desc {
+    color: var(--text-muted) !important;
+}
+
+/* ===================================
+   4. LUXURY HERO SECTION & HERO CAROUSEL STYLES
+   =================================== */
+.hero-slide-bg {
+    height: 80vh; 
+    min-height: 550px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    background-image: linear-gradient(to right, rgba(255, 249, 221, 0.786) 0%, rgba(0, 0, 0, 0) 60%), var(--bg-image);
+}
+
+.hero-text-box {
+    max-width: 600px;
+    animation: fadeInHero 0.8s ease-in-out;
+}
+
+@keyframes fadeInHero {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.carousel-indicators [data-bs-target] {
+    background-color: #1a1a1a !important;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%; 
+}
+
+[data-theme="dark"] .hero-slide-bg {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0)), var(--bg-image) !important;
+}
+
+.hero-text-box h1 {
+    font-family: 'Playfair Display', georgia, serif;
+    font-weight: 600;
+    color: var(--text-primary) !important;
+}
+/*change color (light mode)*/
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    filter: invert(1); 
+}
+
+/* (Dark Mode)*/
+[data-theme="dark"] .carousel-control-prev-icon,
+[data-theme="dark"] .carousel-control-next-icon {
+    filter: invert(0) !important;
+}
+
+/* ===================================
+   5. SECTIONS & CARDS
+   =================================== */
+.section-title-elegant {
+    font-family: 'Playfair Display', georgia, serif;
+    font-weight: 600;
+    position: relative;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+    color: var(--text-primary);
+}
+
+.section-title-elegant::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 50px;
+    height: 1px;
+    background-color: var(--text-primary) !important;
+}
+
+/* Cards & Containers */
+.card, .element-card {
+    background-color: var(--bg-card) !important;
+    color: var(--text-primary) !important;
+    border: 1px solid var(--border-color) !important;
+    transition: background-color 0.4s ease, border-color 0.4s ease;
+}
+
+.bg-light, .bg-light-skin, .contact-luxury-form {
+    background-color: var(--bg-light-accent) !important;
+    transition: background-color 0.4s ease;
+}
+
+/* Product Cards */
+.product-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.img-container {
+    overflow: hidden;
+    aspect-ratio: 1 / 1;
+}
+
+.product-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.product-card:hover .product-img {
+    transform: scale(1.06);
+}
+
+.product-price-text {
+    color: var(--text-primary) !important;
+}
+
+/* Filter Buttons */
+.filter-btn {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    color: var(--text-primary);
+    padding: 8px 20px;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s;
+}
+
+.filter-btn.active, .filter-btn:hover {
+    background-color: var(--text-primary) !important;
+    color: var(--bg-primary) !important;
+    border-color: var(--text-primary) !important;
+}
+
+/* ===================================
+   6. TEXT COLORS & FORM UTILITIES
+   ========================================================================== */
+.form-control, .form-select {
+    background-color: var(--input-bg) !important;
+    color: var(--text-primary) !important;
+    border: 1px solid var(--border-color) !important;
+}
+
+.form-control::placeholder {
+    color: var(--text-muted) !important;
+}
+
+.btn-outline-dark, .btn-signin-top, .btn-learn-ing {
+    color: var(--text-primary) !important;
+    border-color: var(--text-primary) !important;
+}
+
+.btn-outline-dark:hover, .btn-signin-top:hover, .btn-learn-ing:hover {
+    background-color: var(--text-primary) !important;
+    color: var(--bg-primary) !important;
+}
+
+.btn-dark {
+    background-color: var(--text-primary) !important;
+    color: var(--bg-primary) !important;
+    border: none !important;
+}
+.btn-dark:hover {
+    background-color: #a38a75 !important; 
+    color: #ffffff !important;
+}
+
+/* ==========================================================================
+   7. MODALS & TOASTS
+   ========================================================================== */
+.modal-content {
+    background-color: var(--bg-card) !important;
+    color: var(--text-primary) !important;
+    border: 1px solid var(--border-color) !important;
+}
+
+.auth-modal-box .modal-header {
+    background-color: transparent !important; 
+    border-bottom: none !important;          
+    padding-bottom: 0 !important;            
+}
+
+.btn-close {
+    filter: invert(var(--dark-mode-invert, 0));
+}
+
+[data-theme="dark"] .btn-close {
+    --dark-mode-invert: 1; 
+}
+
+#toast {
+    transition: opacity 0.3s ease-in-out;
+    letter-spacing: 1px;
+}
+
+/* ==========================================================================
+   8. MODERN AUTHENTICATION MODAL STYLES
+   ========================================================================== */
+.auth-modal-box {
+    border-radius: 20px !important; 
+    padding: 25px !important;
+    background-color: var(--bg-card, #ffffff) !important; 
+    border: none !important;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15) !important;
+}
+
+.auth-title {
+    font-family: 'Poppins', sans-serif !important;
+    font-size: 1.8rem;
+    color: var(--text-primary, #000000);
+}
+
+.auth-label {
+    color: #1a1a1a !important;
+    font-size: 0.95rem;
+    margin-bottom: 6px;
+    display: inline-block;
+}
+[data-theme="dark"] .auth-label {
+    color: #e0e0e0 !important;
+}
+
+.auth-input {
+    border: 1px solid #dcdcdc !important;
+    border-radius: 8px !important; 
+    background-color: var(--input-bg, #ffffff) !important;
+    font-size: 0.95rem;
+    color: var(--text-primary, #000000) !important;
+}
+.auth-input:focus {
+    border-color: #a38a75 !important;
+    box-shadow: 0 0 0 3px rgba(163, 138, 117, 0.15) !important;
+    outline: none;
+}
+
+.btn-gradient-continue {
+    background: linear-gradient(90deg, #fafaeb 0%, #bbc294 100%) !important;
+    border: none !important;
+    border-radius: 8px !important; 
+    font-size: 1rem;
+    letter-spacing: 0.5px;
+    padding: 12px !important;
+    transition: opacity 0.3s ease;
+}
+.btn-gradient-continue:hover {
+    opacity: 0.92;
+    color: #ffffff !important;
+}
+
+.text-muted-opacity {
+    color: #e2e8f0 !important;
+    opacity: 1 !important; 
+}
+
+.btn-social-auth {
+    border: 1px solid #dddddd !important;
+    border-radius: 8px !important;
+    background-color: transparent !important;
+    padding: 11px !important;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+.btn-social-auth:hover {
+    background-color: rgba(0, 0, 0, 0.03) !important;
+}
+.btn-social-auth:active {
+    transform: scale(0.98); 
+}
+[data-theme="dark"] .btn-social-auth {
+    border-color: #444444 !important;
+}
+[data-theme="dark"] .btn-social-auth:hover {
+    background-color: rgba(255, 255, 255, 0.05) !important;
+}
+
+.text-dark-adapt {
+    color: #495057 !important;
+    font-size: 0.95rem;
+}
+[data-theme="dark"] .text-dark-adapt {
+    color: #f8f9fa !important;
+}
+
+[data-theme="dark"] .icon-git-adapt {
+    color: #ffffff !important; 
+}
+
+.text-muted-adapt {
+    color: #6c757d;
+}
+[data-theme="dark"] .text-muted-adapt {
+    color: #adb5bd;
+}
+
+.link-signup-red {
+    color: #443d2a !important;
+    font-weight: 600;
+}
+.link-signup-red:hover {
+    text-decoration: underline !important;
+}
+
+
+.quickview-content {
+    background-color: #faf8f5; 
+    position: relative;
+}
+
+.custom-close-btn {
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    z-index: 10;
+    opacity: 0.7;
+}
+
+.product-img-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    min-height: 400px;
+}
+
+.quickview-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.product-badge {
+    background-color: transparent;
+    color: #1a1a1a;
+    border: 1px solid #1a1a1a;
+    font-size: 0.7rem;
+    padding: 4px 8px;
+}
+
+.product-title {
+    color: #1a1a1a;
+    font-size: 1.75rem;
+}
+
+.product-rating .stars {
+    color: #ffb400;
+}
+
+.description-text {
+    font-size: 0.9rem;
+    color: #555555;
+    line-height: 1.6;
+}
+
+.tracking-wider {
+    letter-spacing: 1.5px;
+}/*dark mode*/
+
+[data-theme="dark"] .quickview-content {
+    background-color: #121212 !important; 
+}
+
+[data-theme="dark"] .product-title {
+    color: #ffffff !important; 
+}
+
+[data-theme="dark"] .product-badge {
+    color: #ffffff !important;
+    border-color: #ffffff !important;
+}
+
+[data-theme="dark"] .description-text {
+    color: #efefef !important; 
+}
+[data-theme="dark"] .custom-close-btn {
+    filter: invert(0) !important;
+
+}
+[data-theme="dark"] .btn-add-cart {
+    background-color: #ffffff !important;
+    color: #121212 !important;
+}
+
+[data-theme="dark"] .btn-wishlist {
+    color: #ffffff !important;
+    border-color: #333333 !important;
+}
+
+/* Light Mode*/
+.custom-fav-offcanvas {
+    background-color: #faf8f5 !important; 
+    width: 380px !important; 
+}
+
+.fav-img-box {
+    width: 70px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.fav-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.font-serif {
+    font-family: 'Playfair Display', georgia, serif;
+}
+
+/*  Dark Mode */
+[data-theme="dark"] .custom-fav-offcanvas {
+    background-color: #121212 !important; 
+    color: #ffffff !important;
+}
+
+[data-theme="dark"] .custom-fav-offcanvas .offcanvas-header,
+[data-theme="dark"] .custom-fav-offcanvas .fav-item {
+    border-color: #222222 !important; 
+}
+
+[data-theme="dark"] .custom-fav-offcanvas .text-muted {
+    color: #a0a0a0 !important;
+}
+
+[data-theme="dark"] .custom-fav-offcanvas .fav-img-box {
+    background-color: #1a1a1a !important;
+}
+.custom-fav-offcanvas .custom-close-btn {
+    filter: invert(0) !important;
+}
+[data-theme="dark"] .custom-fav-offcanvas .custom-close-btn {
+    filter: invert(1) !important; 
+}
+
+
+.custom-hero-carousel-inner {
+    width: 100%;
+    height: 480px; 
+    background-color: #f8f9fa;
+}
+
+
+.hero-slide-img {
+    width: 100%;
+    height: 480px; 
+    object-fit: cover; 
+    object-position: center;
+}
+
+
+.carousel-fade .carousel-item {
+    opacity: 0;
+    transition-property: opacity;
+    transition-duration: 0.8s;
+}
+
+.carousel-fade .carousel-item.active {
+    opacity: 1;
+}
+
+
+@media (max-width: 991px) {
+    .custom-hero-carousel-inner,
+    .hero-slide-img {
+        height: 350px; 
+    }
+}
+
+.rating-stars {
+  color: #ffc107;
+}
+
+
+.review-count {
+  color: #6c757d; 
+}
+
+
+body.dark-mode .rating-stars {
+  color: #f8c057;
+}
+
+body.dark-mode .review-count {
+  color: #adb5bd; 
+}
+

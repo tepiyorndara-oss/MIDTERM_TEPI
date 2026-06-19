@@ -1,0 +1,1555 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SEAN Skin | Premium & Elegant Skincare Experience</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- Bootstrap JS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="navbar navbar-expand-lg navbar-light sticky-top shadow-sm transparent-nav">
+    <div class="container py-2">
+      <a class="navbar-brand fw-bold branding-logo" href="#">SEAN <span class="text-muted fw-light">SKIN</span></a>
+
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+
+        <div class="row w-100 align-items-start mt-3 mt-lg-0 g-3">
+
+          <div class="col-4 col-lg-auto me-lg-auto">
+            <ul class="navbar-nav gap-3 gap-lg-4 fw-medium">
+              <li class="nav-item"><a class="nav-link p-0 p-lg-2" href="#home">Home</a></li>
+              <li class="nav-item"><a class="nav-link p-0 p-lg-2" href="#shop">Shop</a></li>
+              <li class="nav-item"><a class="nav-link p-0 p-lg-2" href="#ingredients">Ingredients</a></li>
+              <li class="nav-item"><a class="nav-link p-0 p-lg-2" href="#about">Our Story</a></li>
+              <li class="nav-item"><a class="nav-link p-0 p-lg-2" href="#contact">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="col-4 col-lg-auto d-flex justify-content-center align-items-center gap-3">
+            <button id="theme-toggle" class="btn btn-link p-0 border-0 fs-5" aria-label="Toggle Theme">
+              <i class="bi bi-moon-stars" id="theme-icon"></i>
+            </button>
+
+            <div class="cart-icon-wrapper position-relative" data-bs-toggle="modal" data-bs-target="#CartModal"
+              style="cursor: pointer;">
+              <i class="bi bi-bag fs-4 icon-cart-bag"></i>
+              <span id="cart-count"
+                class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-dark">0</span>
+            </div>
+
+            <div class="heart-icon-wrapper position-relative" data-bs-toggle="offcanvas"
+              data-bs-target="#FavoriteOffcanvas" style="cursor: pointer;">
+              <i class="bi bi-heart fs-4"></i>
+              <span id="fav-count"
+                class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-dark">0</span>
+            </div>
+          </div>
+
+          <div class="col-4 col-lg-auto d-flex justify-content-end align-items-center">
+            <button type="button" class="btn btn-outline-dark btn-sm px-3 rounded-3 btn-signin-top"
+              data-bs-toggle="modal" data-bs-target="#SignInModal">
+              Sign In
+            </button>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </header>
+  <!---slide-->
+  <!-- ==========================================================================
+     HERO CAROUSEL SECTION
+     ========================================================================== -->
+  <div id="heroBrandCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4000">
+
+    <!-- Carousel Indicators -->
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#heroBrandCarousel" data-bs-slide-to="0" class="active" aria-current="true"
+        aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#heroBrandCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#heroBrandCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      <button type="button" data-bs-target="#heroBrandCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+      <button type="button" data-bs-target="#heroBrandCarousel" data-bs-slide-to="4" aria-label="Slide 5"></button>
+    </div>
+
+    <!-- Carousel Slides-->
+    <div class="carousel-inner">
+
+      <!-- រូបភាពទី ១ (Active) -->
+      <div class="carousel-item active">
+        <div class="hero-slide-bg" style="--bg-image: url('./img/image/banner-1.jpg');">
+          <div class="container h-100 d-flex align-items-center">
+            <div class="hero-text-box">
+              <span class="text-uppercase tracking-wider small fw-bold text-muted">Natural • Minimal • Glowing</span>
+              <h1 class="display-3 fw-bold my-3">Reveal Your Skin's<br>Natural Radiance</h1>
+              <p class="lead mb-4">Dermatologist-tested skincare crafted with organic premium botanical extracts for
+                timeless beauty based in Phnom Penh.</p>
+              <div class="d-flex gap-3">
+                <a href="#shop" class="btn btn-dark px-4 py-2">EXPLORE SHOP</a>
+                <a href="#ingredients" class="btn btn-outline-dark px-4 py-2">LEARN INGREDIENTS</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- រូបភាពទី ២ -->
+      <div class="carousel-item">
+        <div class="hero-slide-bg" style="--bg-image: url('./img/image/banner-2.jpg');">
+          <div class="container h-100 d-flex align-items-center">
+            <div class="hero-text-box">
+              <span class="text-uppercase tracking-wider small fw-bold text-muted">Pure • Premium • Organic</span>
+              <h1 class="display-3 fw-bold my-3">The Liquid Quartz<br>Cleanser Edition</h1>
+              <p class="lead mb-4">Experience crystal clear hydration that purifies deeply without stripping your skin's
+                natural moisture barrier.</p>
+              <div class="d-flex gap-3">
+                <a href="#shop" class="btn btn-dark px-4 py-2">SHOP NOW</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- រូបភាពទី ៣ -->
+      <div class="carousel-item">
+        <div class="hero-slide-bg" style="--bg-image: url('./img/image/banner-3.jpg');">
+          <div class="container h-100 d-flex align-items-center">
+            <div class="hero-text-box">
+              <span class="text-uppercase tracking-wider small fw-bold text-muted">Hydration • Cloud • Nectar</span>
+              <h1 class="display-3 fw-bold my-3">Deep Velvet<br>Ozone Essence</h1>
+              <p class="lead mb-4">An advanced oxygen-infused elixir formula targeting dark spots for an ultimate
+                soft-focus skin texture.</p>
+              <div class="d-flex gap-3">
+                <a href="#shop" class="btn btn-dark px-4 py-2">EXPLORE ESSENCE</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- រូបភាពទី ៤ -->
+      <div class="carousel-item">
+        <div class="hero-slide-bg" style="--bg-image: url('./img/image/banner-4.jpg');">
+          <div class="container h-100 d-flex align-items-center">
+            <div class="hero-text-box">
+              <span class="text-uppercase tracking-wider small fw-bold text-muted">Protection • Light • Veil</span>
+              <h1 class="display-3 fw-bold my-3">Solar Barrier Veil<br>SPF 50+ Protection</h1>
+              <p class="lead mb-4">An invisible lightweight premium defense shield safeguarding against intense sunlight
+                and modern screen blue lights.</p>
+              <div class="d-flex gap-3">
+                <a href="#shop" class="btn btn-dark px-4 py-2">PRE-ORDER NOW</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- រូបភាពទី 5 -->
+      <div class="carousel-item">
+        <div class="hero-slide-bg" style="--bg-image: url('./img/image/banner-5.jpg');">
+          <div class="container h-100 d-flex align-items-center">
+            <div class="hero-text-box">
+              <span class="text-uppercase tracking-wider small fw-bold text-muted"> SEAN SKIN • Exclusive</span>
+              <h1 class="display-3 fw-bold my-3">Elevate Your Daily<br>Skincare Ritual</h1>
+              <p class="lead mb-4">Crafting luxurious, bespoke routines tailored perfectly to unmask your inner elegant
+                aesthetic radiance.</p>
+              <div class="d-flex gap-3">
+                <a href="#shop" class="btn btn-dark px-4 py-2">VIEW FULL COLLECTION</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ព្រួញបញ្ជាឆ្វេង ស្តាំ -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroBrandCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#heroBrandCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+
+  <section class="py-5 bg-light" id="ingredients">
+    <div class="container text-center py-4">
+      <h2 class="section-title-elegant">Crafted From Pure Elements</h2>
+      <p class="text-muted max-w-md mx-auto mb-5">We screen every ingredient to ensure ultimate safety and potent
+        dynamic results.</p>
+      <div class="row g-4">
+
+        <div class="col-md-4">
+          <div class="p-4 bg-white shadow-sm border-0 h-100 element-card">
+            <div class="fs-1 mb-3 text-secondary"><i class="bi bi-droplet"></i></div>
+            <h5>Hyaluronic Acid</h5>
+            <p class="text-muted small">Deeply hydrates the skin barrier, locking in moisture for 24-hour dewiness.</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="p-4 bg-white shadow-sm border-0 h-100 element-card">
+            <div class="fs-1 mb-3 text-secondary"><i class="bi bi-flower1"></i></div>
+            <h5>Centella Asiatica</h5>
+            <p class="text-muted small">Soothes redness, repairs sensitive cells, and reduces acne irritation smoothly.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="p-4 bg-white shadow-sm border-0 h-100 element-card">
+            <div class="fs-1 mb-3 text-secondary"><i class="bi bi-brightness-high"></i></div>
+            <h5>Vitamin C Premium</h5>
+            <p class="text-muted small">Brightens hyperpigmentation and boosts collagen synthesis for natural glowing
+              tone.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="py-5" id="shop">
+    <div class="container py-4">
+      <div class="text-center mb-5">
+        <h2 class="section-title-elegant">The Premium Collection</h2>
+      </div>
+
+      <div class="categories-filter d-flex justify-content-center flex-wrap gap-2 mb-5">
+        <button class="filter-btn active" data-filter="all">All Products</button>
+        <button class="filter-btn" data-filter="cleanser">Cleanse</button>
+        <button class="filter-btn" data-filter="serum">Treat & Serum</button>
+        <button class="filter-btn" data-filter="toner">Tone</button>
+        <button class="filter-btn" data-filter="moisturizer">Moisturize</button>
+        <button class="filter-btn" data-filter="sunscreen">Sunscreen</button>
+      </div>
+
+      <div class="row g-4" id="product-grid">
+        <!--cleansing Foam-->
+        <div class="col-6 col-md-4 col-lg-3 product-item" data-category="cleanser">
+          <div class="card h-100 border-0 product-card position-relative">
+            <span class="badge position-absolute top-0 start-0 m-3 rounded-0 bg-dark text-uppercase small">New</span>
+            <div class="img-container bg-light" data-bs-toggle="modal" data-bs-target="#QuickViewModal">
+              <img src="./img/image/cleacing faom.jpg" class="card-img-top product-img" alt="Gentle Jelly Cleanser">
+            </div>
+            <div class="card-body p-3 text-center">
+              <p class="text-muted small mb-1 text-uppercase">SEAN Cleanse</p>
+              <h5 class="card-title fs-6 fw-bold mb-2">Gentle Amino Jelly Cleanser</h5>
+              <div class="d-flex justify-content-center gap-2 align-items-center mb-2">
+                <div class="text-warning small rating-stars">
+                  <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i
+                    class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i>
+                </div>
+                <span class="text-muted small review-count">(48)</span>
+              </div>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="fw-bold product-price-text">$24.00</span>
+                <div class="d-flex justify-content-end gap-2 align-items-center mt-3">
+                  <button class="btn btn-dark btn-sm rounded-0 add-to-cart-btn" data-id="1"
+                    data-name="Gentle Amino Jelly Cleanser" data-price="24.00">
+                    <i class="bi bi-plus-lg"></i>
+                  </button>
+                  <button class="btn btn-outline-secondary btn-sm rounded-0 add-to-fav-btn" data-id="1"
+                    data-name="Gentle Amino Jelly Cleanser" data-price="24.00"
+                    data-img="./img/image/treatment-serum-1.jpg">
+                    <i class="bi bi-heart"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!--treatment serum-->
+        <div class="col-6 col-md-4 col-lg-3 product-item" data-category="serum">
+          <div class="card h-100 border-0 product-card position-relative">
+            <span class="badge position-absolute top-0 start-0 m-3 rounded-0 bg-secondary text-uppercase small">Best
+              Seller</span>
+            <div class="img-container bg-light" data-bs-toggle="modal" data-bs-target="#serumQuickViewModal">
+              <img src="./img/image/treatment-serum-1.jpg" class="card-img-top product-img" alt="Glow Booster Serum">
+            </div>
+            <div class="card-body p-3 text-center">
+              <p class="text-muted small mb-1 text-uppercase">SEAN Treatment</p>
+              <h5 class="card-title fs-6 fw-bold mb-2">10% Niacinamide Glow Serum</h5>
+              <div class="d-flex justify-content-center gap-2 align-items-center mb-2">
+                <div class="text-warning small rating-stars">
+                  <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i
+                    class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i>
+                </div>
+                <span class="text-muted small review-count">(124)</span>
+              </div>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="fw-bold product-price-text">$38.00</span>
+                <div class="d-flex justify-content-end gap-2 align-items-center mt-3">
+                  <button class="btn btn-dark btn-sm rounded-0 add-to-cart-btn" data-id="2"
+                    data-name="10% Niacinamide Glow Serum" data-price="38.00">
+                    <i class="bi bi-plus-lg"></i>
+                  </button>
+                  <button class="btn btn-outline-secondary btn-sm rounded-0 add-to-fav-btn" data-id="2"
+                    data-name="10% Niacinamide Glow Serum" data-price="38.00"
+                    data-img="./img/image/treatment-serum-1.jpg">
+                    <i class="bi bi-heart"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!--Ceramide Milky Rice Toner-->
+        <div class="col-6 col-md-4 col-lg-3 product-item" data-category="toner">
+          <div class="card h-100 border-0 product-card position-relative">
+            <div class="img-container bg-light" data-bs-toggle="modal" data-bs-target="#TonerQuickViewModal">
+              <img src="./img/image/Ceramide Milky Rice Toner.jpg" class="card-img-top product-img"
+                alt="Hydrating Rice Toner">
+            </div>
+            <div class="card-body p-3 text-center">
+              <p class="text-muted small mb-1 text-uppercase">SEAN Balance</p>
+              <h5 class="card-title fs-6 fw-bold mb-2">Ceramide Milky Rice Toner</h5>
+              <div class="d-flex justify-content-center gap-2 align-items-center mb-2">
+                <div class="text-warning small rating-stars">
+                  <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i
+                    class="bi bi-star-fill"></i> <i class="bi bi-star-half"></i>
+                </div>
+                <span class="text-muted small review-count">(92)</span>
+              </div>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="fw-bold product-price-text">$28.00</span>
+                <div class="d-flex justify-content-end gap-2 align-items-center mt-3">
+                  <button class="btn btn-dark btn-sm rounded-0 add-to-cart-btn" data-id="1"
+                    data-name="Ceramide Milky Rice Toner" data-price="28.00">
+                    <i class="bi bi-plus-lg"></i>
+                  </button>
+                  <button class="btn btn-outline-secondary btn-sm rounded-0 add-to-fav-btn" data-id="1"
+                    data-name="Ceramide Milky Rice Toner" data-price="28.00"
+                    data-img="./img/image/Ceramide Milky Rice Toner.jpg">
+                    <i class="bi bi-heart"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!--Probiotic Skin Barrier Cream-->
+        <div class="col-6 col-md-4 col-lg-3 product-item" data-category="moisturizer">
+          <div class="card h-100 border-0 product-card position-relative">
+            <div class="img-container bg-light" data-bs-toggle="modal" data-bs-target="#MoisturizerQuickViewModal">
+              <img src="./img/image/motirisure-1.jpg" class="card-img-top product-img" alt="Barrier Cream">
+            </div>
+            <div class="card-body p-3 text-center">
+              <p class="text-muted small mb-1 text-uppercase">SEAN Moisture</p>
+              <h5 class="card-title fs-6 fw-bold mb-2">Probiotic Skin Barrier Cream</h5>
+              <div class="d-flex justify-content-center gap-2 align-items-center mb-2">
+                <div class="text-warning small rating-stars">
+                  <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i
+                    class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i>
+                </div>
+                <span class="text-muted small review-count">(76)</span>
+              </div>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="fw-bold product-price-text">$32.00</span>
+                <div class="d-flex justify-content-end gap-2 align-items-center mt-3">
+                  <button class="btn btn-dark btn-sm rounded-0 add-to-cart-btn" data-id="4"
+                    data-name="Probiotic Skin Barrier Cream" data-price="32.00">
+                    <i class="bi bi-plus-lg"></i>
+                  </button>
+                  <button class="btn btn-outline-secondary btn-sm rounded-0 add-to-fav-btn" data-id="4"
+                    data-name="Probiotic Skin Barrier Cream" data-price="32.00" data-img="./img/image/motirisure-1.jpg">
+                    <i class="bi bi-heart"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!--Solar Barrier Veil SPF 50+-->
+        <div class="col-6 col-md-4 col-lg-3 product-item" data-category="sunscreen">
+          <div class="card h-100 border-0 product-card position-relative">
+            <div class="img-container bg-light" data-bs-toggle="modal" data-bs-target="#SunscreenQuickViewModal">
+              <img src="./img/image/sunscreen-1.jpg" class="card-img-top product-img" alt="Solar Barrier Veil SPF 50+">
+            </div>
+            <div class="card-body p-3 text-center">
+              <p class="text-muted small mb-1 text-uppercase">SEAN Protect</p>
+              <h5 class="card-title fs-6 fw-bold mb-2">Solar Barrier Veil SPF 50+</h5>
+              <div class="d-flex justify-content-center gap-2 align-items-center mb-2">
+                <div class="text-warning small rating-stars">
+                  <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i
+                    class="bi bi-star-fill"></i> <i class="bi bi-star-half"></i>
+                </div>
+                <span class="text-muted small review-count">(54)</span>
+              </div>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="fw-bold product-price-text">$35.00</span>
+                <div class="d-flex justify-content-end gap-2 align-items-center mt-3">
+                  <button class="btn btn-dark btn-sm rounded-0 add-to-cart-btn" data-id="5"
+                    data-name="Solar Barrier Veil SPF 50+" data-price="35.00">
+                    <i class="bi bi-plus-lg"></i>
+                  </button>
+                  <button class="btn btn-outline-secondary btn-sm rounded-0 add-to-fav-btn" data-id="5"
+                    data-name="Solar Barrier Veil SPF 50+" data-price="35.00" data-img="./img/image/sunscreen-1.jpg">
+                    <i class="bi bi-heart"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!--Deep Velvet Ozone Mask-->
+        <div class="col-6 col-md-4 col-lg-3 product-item" data-category="serum">
+          <div class="card h-100 border-0 product-card position-relative">
+            <div class="img-container bg-light" data-bs-toggle="modal" data-bs-target="#DeepMaskQuickViewModal">
+              <img src="./img/image/Deep-Mask.jpg" class="card-img-top product-img" alt="Deep Velvet Ozone Mask">
+            </div>
+            <div class="card-body p-3 text-center">
+              <p class="text-muted small mb-1 text-uppercase">SEAN Care</p>
+              <h5 class="card-title fs-6 fw-bold mb-2">Deep Velvet Ozone Mask</h5>
+              <div class="d-flex justify-content-center gap-2 align-items-center mb-2">
+                <div class="text-warning small rating-stars">
+                  <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i
+                    class="bi bi-star-fill"></i> <i class="bi bi-star-half"></i>
+                </div>
+                <span class="text-muted small review-count">(85)</span>
+              </div>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="fw-bold product-price-text">$23.00</span>
+                <div class="d-flex justify-content-end gap-2 align-items-center mt-3">
+                  <button class="btn btn-dark btn-sm rounded-0 add-to-cart-btn" data-id="5"
+                    data-name="Deep Velvet Ozone Mask" data-price="23.00">
+                    <i class="bi bi-plus-lg"></i>
+                  </button>
+                  <button class="btn btn-outline-secondary btn-sm rounded-0 add-to-fav-btn" data-id="5"
+                    data-name="Deep Velvet Ozone Mask" data-price="23.00" data-img="./img/image/Deep-Mask.jpg">
+                    <i class="bi bi-heart"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!--Purifying Gel-to-Water Shampoo-->
+        <div class="col-6 col-md-4 col-lg-3 product-item" data-category="cleanser">
+          <div class="card h-100 border-0 product-card position-relative">
+            <div class="img-container bg-light" data-bs-toggle="modal" data-bs-target="#GelShampooQuickViewModal">
+              <img src="./img/image/diary-shampoo.jpg" class="card-img-top product-img"
+                alt="Purifying Gel-to-Water Shampoo">
+            </div>
+            <div class="card-body p-3 text-center">
+              <p class="text-muted small mb-1 text-uppercase">SEAN Hair Care</p>
+              <h5 class="card-title fs-6 fw-bold mb-2">Purifying Gel-to-Water Shampoo</h5>
+              <div class="d-flex justify-content-center gap-2 align-items-center mb-2">
+                <div class="text-warning small rating-stars">
+                  <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i
+                    class="bi bi-star-fill"></i> <i class="bi bi-star-half"></i>
+                </div>
+                <span class="text-muted small review-count">(76)</span>
+              </div>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="fw-bold product-price-text">$30.00</span>
+                <div class="d-flex justify-content-end gap-2 align-items-center mt-3">
+                  <button class="btn btn-dark btn-sm rounded-0 add-to-cart-btn" data-id="5"
+                    data-name="Purifying Gel-to-Water Shampoo" data-price="30.00">
+                    <i class="bi bi-plus-lg"></i>
+                  </button>
+                  <button class="btn btn-outline-secondary btn-sm rounded-0 add-to-fav-btn" data-id="5"
+                    data-name="Purifying Gel-to-Water Shampoo" data-price="30.00"
+                    data-img="./img/image/diary-shampoo.jpg">
+                    <i class="bi bi-heart"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!--Mineral Rich Daily Conditioner-->
+        <div class="col-6 col-md-4 col-lg-3 product-item" data-category="cleanser">
+          <div class="card h-100 border-0 product-card position-relative">
+            <div class="img-container bg-light" data-bs-toggle="modal" data-bs-target="#GelConditionerQuickViewModal">
+              <img src="./img/image/diary-conditioner.jpg" class="card-img-top product-img"
+                alt="Mineral Rich Daily Conditioner">
+            </div>
+            <div class="card-body p-3 text-center">
+              <p class="text-muted small mb-1 text-uppercase">SEAN Hair Care</p>
+              <h5 class="card-title fs-6 fw-bold mb-2">Mineral Rich Daily Conditioner</h5>
+              <div class="d-flex justify-content-center gap-2 align-items-center mb-2">
+                <div class="text-warning small rating-stars">
+                  <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i
+                    class="bi bi-star-fill"></i> <i class="bi bi-star-half"></i>
+                </div>
+
+                <span class="text-muted small review-count">(89)</span>
+              </div>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="fw-bold product-price-text">$37.00</span>
+                <div class="d-flex justify-content-end gap-2 align-items-center mt-3">
+                  <button class="btn btn-dark btn-sm rounded-0 add-to-cart-btn" data-id="5"
+                    data-name="Mineral Rich Daily Conditioner" data-price="37.00">
+                    <i class="bi bi-plus-lg"></i>
+                  </button>
+                  <button class="btn btn-outline-secondary btn-sm rounded-0 add-to-fav-btn" data-id="5"
+                    data-name="Mineral Rich Daily Conditioner" data-price="37.00"
+                    data-img="./img/image/diary-conditioner.jpg">
+                    <i class="bi bi-heart"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!--Nourishing Shampoo-->
+        <div class="col-6 col-md-4 col-lg-3 product-item" data-category="cleanser">
+          <div class="card h-100 border-0 product-card position-relative">
+            <div class="img-container bg-light" data-bs-toggle="modal" data-bs-target="#ShampooQuickViewModal">
+              <img src="./img/image/shampoo-1.jpg" class="card-img-top product-img" alt="Nourishing Shampoo">
+            </div>
+            <div class="card-body p-3 text-center">
+              <p class="text-muted small mb-1 text-uppercase">SEAN Hair Care </p>
+              <h5 class="card-title fs-6 fw-bold mb-2">Nourishing Shampoo</h5>
+              <div class="d-flex justify-content-center gap-2 align-items-center mb-2">
+                <div class="text-warning small rating-stars">
+                  <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i
+                    class="bi bi-star-fill"></i> <i class="bi bi-star-half"></i>
+                </div>
+                <span class="text-muted small review-count">(67)</span>
+              </div>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="fw-bold product-price-text">$25.00</span>
+                <div class="d-flex justify-content-end gap-2 align-items-center mt-3">
+                  <button class="btn btn-dark btn-sm rounded-0 add-to-cart-btn" data-id="5"
+                    data-name="Nourishing Shampoo" data-price="25.00">
+                    <i class="bi bi-plus-lg"></i>
+                  </button>
+                  <button class="btn btn-outline-secondary btn-sm rounded-0 add-to-fav-btn" data-id="5"
+                    data-name="Nourishing Shampoo" data-price="25.00" data-img="./img/image/shampoo-1.jpg">
+                    <i class="bi bi-heart"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!--Nourishing Conditioner-->
+        <div class="col-6 col-md-4 col-lg-3 product-item" data-category="cleanser">
+          <div class="card h-100 border-0 product-card position-relative">
+            <div class="img-container bg-light" data-bs-toggle="modal" data-bs-target="#ConditionerQuickViewModal">
+              <img src="./img/image/conditioner-1.jpg" class="card-img-top product-img" alt="Nourishing Conditioner">
+            </div>
+            <div class="card-body p-3 text-center">
+              <p class="text-muted small mb-1 text-uppercase">SEAN Hair Care </p>
+              <h5 class="card-title fs-6 fw-bold mb-2">Nourishing Conditioner</h5>
+              <div class="d-flex justify-content-center gap-2 align-items-center mb-2">
+                <div class="text-warning small rating-stars">
+                  <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i
+                    class="bi bi-star-fill"></i> <i class="bi bi-star-half"></i>
+                </div>
+                <span class="text-muted small review-count">(102)</span>
+              </div>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="fw-bold product-price-text">$27.00</span>
+                <div class="d-flex justify-content-end gap-2 align-items-center mt-3">
+                  <button class="btn btn-dark btn-sm rounded-0 add-to-cart-btn" data-id="5"
+                    data-name="Nourishing Conditioner" data-price="27.00">
+                    <i class="bi bi-plus-lg"></i>
+                  </button>
+                  <button class="btn btn-outline-secondary btn-sm rounded-0 add-to-fav-btn" data-id="5"
+                    data-name="Nourishing Conditioner" data-price="27.00" data-img="./img/image/conditioner-1.jpg">
+                    <i class="bi bi-heart"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!--Nourishing Hair Mask-->
+        <div class="col-6 col-md-4 col-lg-3 product-item" data-category="serum">
+          <div class="card h-100 border-0 product-card position-relative">
+            <div class="img-container bg-light" data-bs-toggle="modal" data-bs-target="#hairMaskQuickViewModal">
+              <img src="./img/image/hair-mask-1.jpg" class="card-img-top product-img" alt="Nourishing Hair Mask">
+            </div>
+            <div class="card-body p-3 text-center">
+              <p class="text-muted small mb-1 text-uppercase">SEAN Hair Care </p>
+              <h5 class="card-title fs-6 fw-bold mb-2">Nourishing Hair Mask</h5>
+              <div class="d-flex justify-content-center gap-2 align-items-center mb-2">
+                <div class="text-warning small rating-stars">
+                  <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i
+                    class="bi bi-star-fill"></i> <i class="bi bi-star-half"></i>
+                </div>
+                <span class="text-muted small review-count">(232)</span>
+              </div>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="fw-bold product-price-text">$25.00</span>
+                <div class="d-flex justify-content-end gap-2 align-items-center mt-3">
+                  <button class="btn btn-dark btn-sm rounded-0 add-to-cart-btn" data-id="5"
+                    data-name="Nourishing Conditioner" data-price="25.00">
+                    <i class="bi bi-plus-lg"></i>
+                  </button>
+                  <button class="btn btn-outline-secondary btn-sm rounded-0 add-to-fav-btn" data-id="5"
+                    data-name="Nourishing Hair Mask" data-price="25.00" data-img="./img/image/hair-mask-1.jpg">
+                    <i class="bi bi-heart"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!--Scalp & Root Treatment (Serum)-->
+        <div class="col-6 col-md-4 col-lg-3 product-item" data-category="serum">
+          <div class="card h-100 border-0 product-card position-relative">
+            <div class="img-container bg-light" data-bs-toggle="modal" data-bs-target="#HairserumQuickViewModal">
+              <img src="./img/image/hair-treament-serum.jpg" class="card-img-top product-img"
+                alt="Scalp & Root Treatment (Serum)">
+            </div>
+            <div class="card-body p-3 text-center">
+              <p class="text-muted small mb-1 text-uppercase">SEAN Hair Care </p>
+              <h5 class="card-title fs-6 fw-bold mb-2">Scalp & Root Treatment (Serum)</h5>
+              <div class="d-flex justify-content-center gap-2 align-items-center mb-2">
+                <div class="text-warning small rating-stars">
+                  <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i
+                    class="bi bi-star-fill"></i> <i class="bi bi-star-half"></i>
+                </div>
+                <span class="text-muted small review-count">(232)</span>
+              </div>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="fw-bold product-price-text">$18.00</span>
+                <div class="d-flex justify-content-end gap-2 align-items-center mt-3">
+                  <button class="btn btn-dark btn-sm rounded-0 add-to-cart-btn" data-id="5"
+                    data-name="Scalp & Root Treatment (Serum)" data-price="18.00">
+                    <i class="bi bi-plus-lg"></i>
+                  </button>
+                  <button class="btn btn-outline-secondary btn-sm rounded-0 add-to-fav-btn" data-id="5"
+                    data-name="Scalp & Root Treatment (Serum)" data-price="18.00"
+                    data-img="./img/image/hair-treament-serum.jpg">
+                    <i class="bi bi-heart"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="py-5 bg-light-skin">
+    <div class="container py-5">
+      <div class="row align-items-center g-5">
+
+        <div class="col-lg-6">
+          <div id="productHeroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel"
+            data-bs-interval="1500">
+            <div class="carousel-inner custom-hero-carousel-inner shadow-lg">
+
+              <div class="carousel-item active">
+                <img src="./img/image/slide-2.jpg" class="d-block w-100 hero-slide-img" alt="Product 1">
+              </div>
+
+              <div class="carousel-item">
+                <img src="./img/image/slide-1.jpg" class="d-block w-100 hero-slide-img" alt="Product 2">
+              </div>
+
+              <div class="carousel-item">
+                <img src="./img/image/treat&sunscreen.jpg" class="d-block w-100 hero-slide-img" alt="Product 3">
+              </div>
+
+              <div class="carousel-item">
+                <img src="./img/image/slide-4.jpg" class="d-block w-100 hero-slide-img" alt="Product 4">
+              </div>
+
+              <div class="carousel-item">
+                <img src="./img/image/slide-3.jpg" class="d-block w-100 hero-slide-img" alt="Product 5">
+              </div>
+
+              <div class="carousel-item">
+                <img src="./img/image/set-hair.jpg" class="d-block w-100 hero-slide-img" alt="Product 6">
+              </div>
+
+              <div class="carousel-item">
+                <img src="./img/image/slide-5.jpg" class="d-block w-100 hero-slide-img" alt="Product 7">
+              </div>
+
+            </div>
+
+            <button class="carousel-control-prev custom-carousel-btn" type="button"
+              data-bs-target="#productHeroCarousel" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next custom-carousel-btn" type="button"
+              data-bs-target="#productHeroCarousel" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <span class="text-uppercase tracking-wider text-muted small fw-bold">Elegance & Science</span>
+          <h2 class="display-5 my-3 font-serif">Conscious Beauty, Tailored For You</h2>
+          <p class="text-muted mb-4">Founded with a vision to eliminate complex routines, SEAN Skin creates concentrated
+            minimalist solutions. We fuse pure plant medicine with clinical actives to deliver immediate glow without
+            harming sensitive cells.</p>
+          <div class="row g-3 mb-4">
+            <div class="col-sm-6">
+              <h6 class="d-flex align-items-center">
+                <i class="bi bi-patch-check me-2 text-secondary"></i> 100% Vegan & Organic
+              </h6>
+            </div>
+
+            <div class="col-sm-6">
+              <h6 class="d-flex align-items-center">
+                <i class="bi bi-shield-check me-2 text-secondary"></i> Cruelty-Free Certified
+              </h6>
+            </div>
+          </div>
+          <a href="#shop" class="btn btn-dark rounded-0 text-uppercase px-4 py-2">Discover Clean Beauty</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="py-5">
+    <div class="container py-4">
+      <div class="row g-5 align-items-center">
+        <div class="col-lg-5">
+          <h2 class="font-serif mb-3">Let's Connect</h2>
+          <p class="text-muted">Have questions about your routine or want to track an elegant package? Message our
+            skincare experts anytime.</p>
+          <div class="mt-4">
+            <p class="mb-3 d-flex align-items-center">
+              <i class="bi bi-geo-alt me-2 text-secondary"></i>
+              <span><strong>Location:</strong> Boeung Keng Kang I, Phnom Penh</span>
+            </p>
+
+            <p class="mb-3 d-flex align-items-center">
+              <i class="bi bi-telephone me-2 text-secondary"></i>
+              <span><strong>Hotline:</strong> +855 96 768 6462</span>
+            </p>
+
+            <p class="mb-0 d-flex align-items-center">
+              <i class="bi bi-envelope me-2 text-secondary"></i>
+              <span><strong>Support:</strong> concierge@seanskin.com</span>
+            </p>
+          </div>
+        </div>
+        <div class="col-lg-7">
+          <form class="p-4 bg-light border-0 shadow-sm contact-luxury-form">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label small fw-bold text-muted">Full Name</label>
+                <input type="text" class="form-control rounded-0 border-0 bg-white p-3" placeholder="Your name">
+              </div>
+              <div class="col-md-6">
+                <label class="form-label small fw-bold text-muted">Email Address</label>
+                <input type="email" class="form-control rounded-0 border-0 bg-white p-3" placeholder="Your email">
+              </div>
+              <div class="col-12">
+                <label class="form-label small fw-bold text-muted">Skin Type Concern</label>
+                <select class="form-select rounded-0 border-0 bg-white p-3">
+                  <option selected>Select Skin Concern...</option>
+                  <option>Dry & Dehydrated Skin</option>
+                  <option>Oily & Acne-Prone Skin</option>
+                  <option>Sensitive Skin Refinement</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label class="form-label small fw-bold text-muted">Special Request Note</label>
+                <textarea class="form-control rounded-0 border-0 bg-white p-3" rows="4"
+                  placeholder="How can we assist you?"></textarea>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-dark rounded-0 w-100 py-3 text-uppercase font-tracking">Send
+                  Inquiry</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-dark text-white pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <h5 class="fw-bold tracking-wider mb-3 footer-logo">SEAN <span class="fw-light text-light">SKIN</span></h5>
+          <p class="small text-white-50">Elevating your daily self-care ritual through high-performance natural
+            formulations.</p>
+          <div class="d-flex gap-3 mt-3">
+            <a href="#" class="text-white-50 fs-5"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="text-white-50 fs-5"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="text-white-50 fs-5"><i class="bi bi-pinterest"></i></a>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <h6 class="text-uppercase small tracking-wider mb-3 text-white-50">Skin Collections</h6>
+          <ul class="list-unstyled small">
+            <li class="mb-2"><a href="#shop" class="text-white-50 text-decoration-none">Amino Cleansers</a></li>
+            <li class="mb-2"><a href="#shop" class="text-white-50 text-decoration-none">Brightening Serums</a></li>
+            <li class="mb-2"><a href="#shop" class="text-white-50 text-decoration-none">Milky Balancing Toners</a></li>
+            <li class="mb-2"><a href="#shop" class="text-white-50 text-decoration-none">Ceramine Moisturizers</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h6 class="text-uppercase small tracking-wider mb-3 text-white-50">Newsletter</h6>
+          <p class="small text-white-50">Subscribe to receive exclusive ritual drops and updates.</p>
+          <div class="input-group">
+            <input type="email"
+              class="form-control bg-transparent border-secondary text-white rounded-0 small input-newsletter"
+              placeholder="Your email">
+            <button class="btn btn-outline-light rounded-0 btn-join-news" type="#submit">Join</button>
+          </div>
+        </div>
+      </div>
+      <hr class="border-secondary my-4">
+      <div class="text-center text-white-50 small">
+        <p class="mb-0">&copy; 2026 SEAN Skin Studio. All rights reserved. Crafted beautifully.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="position-fixed bottom-0 end-0 m-4 p-3 bg-dark text-white shadow small d-none"
+    style="z-index: 1055;">
+
+     Added elegantly to your beauty ritual cart!
+  </div>
+  <!-- Sign In Modal -->
+  <div class="modal fade" id="SignInModal" tabindex="-1" aria-labelledby="SignInModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content auth-modal-box">
+
+        <div class="modal-header border-0 p-0 d-flex justify-content-end">
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+
+        <div class="modal-body p-0">
+          <h3 class="auth-title text-center fw-bold mb-4" id="SignInModalLabel">Sign In</h3>
+
+          <form id="login-form">
+            <div class="mb-3">
+              <label for="emailInput" class="form-label auth-label fw-semibold">Email</label>
+              <input type="email" class="form-control py-2 auth-input" id="emailInput" placeholder="Your email address"
+                required>
+            </div>
+
+            <div class="mb-4">
+              <label for="passwordInput" class="form-label auth-label fw-semibold">Password</label>
+              <input type="password" class="form-control py-2 auth-input" id="passwordInput" placeholder="Your password"
+                required>
+            </div>
+
+            <button type="submit" class="btn btn-primary w-100 fw-bold text-white btn-gradient-continue">
+              Continue
+            </button>
+          </form>
+
+          <div class="d-flex align-items-center my-3">
+            <hr class="flex-grow-1 my-0 text-muted-opacity">
+            <span class="mx-3 text-muted-adapt small">Or</span>
+            <hr class="flex-grow-1 my-0 text-muted-opacity">
+          </div>
+
+          <div class="d-grid gap-2 mb-4">
+            <button type="button" class="btn btn-social-auth d-flex align-items-center justify-content-center gap-2">
+              <i class="bi bi-google text-dark-adapt"></i>
+              <span class="text-dark-adapt fw-medium">Continue with Google</span>
+            </button>
+            <button type="button" class="btn btn-social-auth d-flex align-items-center justify-content-center gap-2">
+              <i class="bi bi-github text-dark-adapt icon-git-adapt"></i>
+              <span class="text-dark-adapt fw-medium">Continue with GitHub</span>
+            </button>
+          </div>
+
+          <p class="text-center mb-0 text-muted-adapt small">
+            Don't have an account? <a href="#" class="link-signup-red text-decoration-none">Sign Up</a>
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+  <!-- Cart Modal -->
+  <div class="modal fade" id="CartModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-md">
+      <div class="modal-content rounded-0 border-0 shadow">
+        <div class="modal-header border-0 modal-cart-header">
+          <h5 class="modal-title fw-bold font-serif">Your Cart</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body p-4">
+          <div id="cart-items-container">
+            <p class="text-muted text-center my-4">Your beauty ritual cart is currently empty.</p>
+          </div>
+          <hr>
+          <div class="d-flex justify-content-between align-items-center fw-bold fs-5 mb-3">
+            <span>Total:</span>
+            <span id="cart-total-price">$0.00</span>
+          </div>
+          <button class="btn btn-dark w-100 rounded-0 py-3 text-uppercase" id="checkout-btn">Proceed to Premium
+            Checkout</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!--information of product-->
+  <!--cleansing Foam-->
+  <div class="modal fade" id="QuickViewModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content rounded-0 border-0 shadow quickview-content">
+
+        <button type="button" class="btn-close custom-close-btn" data-bs-dismiss="modal" aria-label="Close"></button>
+
+        <div class="modal-body p-0">
+          <div class="row g-0">
+
+            <div class="col-md-6 bg-light product-img-wrapper">
+              <img src="./img/image/cleacing faom.jpg" class="quickview-img" alt="Gentle Jelly Cleanser">
+            </div>
+
+            <div class="col-md-6 d-flex flex-column justify-content-center p-4 p-lg-5">
+
+              <div class="mb-2">
+                <span class="badge rounded-0 tracking-wider small text-uppercase product-badge">New</span>
+              </div>
+
+              <h3 class="product-title font-serif fw-bold mb-1">Gentle Amino Jelly Cleanser</h3>
+
+              <div class="product-rating mb-3">
+                <span class="fw-bold product-price-text">$24.00</span>
+                <div class="text-warning small rating-stars">
+                  <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i
+                    class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i>
+                </div>
+                <span class="text-muted small ms-2">(48 reviews)</span>
+              </div>
+
+              <div class="product-about mb-4">
+                <h6 class="text-uppercase small fw-bold tracking-wider text-muted mb-2">About Product</h6>
+                <p class="description-text">
+                  It cleanses your skin deeply and gently. Infused with organic aloe vera and premium botanical
+                  extracts, it leaves your skin feeling incredibly fresh, smooth, and hydrated without any tightness.
+                </p>
+              </div>
+
+              <div class="product-how-to mb-4">
+                <h6 class="text-uppercase small fw-bold tracking-wider text-muted mb-2">How To Use</h6>
+                <p class="description-text">
+                  Apply a small amount to wet hands, rub together to create a soft lather, gently massage onto the face,
+                  and rinse thoroughly with lukewarm water.
+                </p>
+              </div>
+
+              <button class="btn btn-dark rounded-0 w-100 py-2.5 text-uppercase add-to-cart-btn"
+                data-id="cleanser-gentle-amo" data-name="Gentle Amino Jelly Cleanser" data-price="24.00">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+
+  </div>
+
+  <!--treatment serum-->
+  <div class="modal fade" id="serumQuickViewModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content rounded-0 border-0 shadow quickview-content">
+
+        <button type="button" class="btn-close custom-close-btn" data-bs-dismiss="modal" aria-label="Close"></button>
+
+        <div class="modal-body p-0">
+          <div class="row g-0">
+
+            <div class="col-md-6 bg-light product-img-wrapper">
+              <img src="./img/image/treatment-serum-1.jpg" class="quickview-img" alt="Gentle Jelly Cleanser">
+            </div>
+
+            <div class="col-md-6 d-flex flex-column justify-content-center p-4 p-lg-5">
+
+              <div class="mb-2">
+                <span class="badge rounded-0 tracking-wider small text-uppercase product-badge">Best Seller</span>
+              </div>
+
+              <h3 class="product-title font-serif fw-bold mb-1">10% Niacinamide Glow Serum</h3>
+
+              <div class="product-rating mb-3">
+                <span class="fw-bold product-price-text">$38.00</span>
+                <div class="text-warning small rating-stars">
+                  <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i
+                    class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i>
+                </div>
+                <span class="text-muted small ms-2">(124 reviews)</span>
+              </div>
+
+              <div class="product-about mb-4">
+                <h6 class="text-uppercase small fw-bold tracking-wider text-muted mb-2">About Product</h6>
+                <p class="description-text">
+                  It's a concentrated elixir designed to target hyperpigmentation, minimize the appearance of pores, and
+                  balance oil production. This fast-absorbing formula targets dark spots and dullness directly,
+                  revealing a brighter and more even skin tone.</p>
+              </div>
+
+              <div class="product-how-to mb-4">
+                <h6 class="text-uppercase small fw-bold tracking-wider text-muted mb-2">How To Use</h6>
+                <p class="description-text">
+                  Apply 2-3 drops onto clean, toned skin. Gently smooth and press the serum over your face and neck.
+                  Allow it to absorb fully before applying your moisturizer.
+                </p>
+              </div>
+
+              <button class="btn btn-dark rounded-0 w-100 py-2.5 text-uppercase add-to-cart-btn" data-id="serum-glow-10"
+                data-name="10% Niacinamide Glow Serum" data-price="38.00">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+
+  </div>
+  <!--Ceramide Milky Rice Toner-->
+  <div class="modal fade" id="TonerQuickViewModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content rounded-0 border-0 shadow quickview-content">
+
+        <button type="button" class="btn-close custom-close-btn" data-bs-dismiss="modal" aria-label="Close"></button>
+
+        <div class="modal-body p-0">
+          <div class="row g-0">
+
+            <div class="col-md-6 bg-light product-img-wrapper">
+              <img src="./img/image/Ceramide Milky Rice Toner.jpg" class="quickview-img" alt="Ceramide Milky Rice Toner">
+            </div>
+
+            <div class="col-md-6 d-flex flex-column justify-content-center p-4 p-lg-5">
+
+              <h3 class="product-title font-serif fw-bold mb-1">Ceramide Milky Rice Toner</h3>
+
+              <div class="product-rating mb-3">
+                <span class="fw-bold product-price-text">$28.00</span>
+                <div class="text-warning small rating-stars">
+                  <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i
+                    class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i>
+                </div>
+                <span class="text-muted small ms-2">(92 reviews)</span>
+              </div>
+
+              <div class="product-about mb-4">
+                <h6 class="text-uppercase small fw-bold tracking-wider text-muted mb-2">About Product</h6>
+                <p class="description-text">
+                  It combines traditional, brightening rice extracts with a fortifying ceramide complex. Its unique, lightweight milky texture sinks in instantly to quench thirsty cells, soothe redness, and smooth uneven texture. It acts as the perfect comforting base to lock in deep hydration.</p>
+              </div>
+
+              <div class="product-how-to mb-4">
+                <h6 class="text-uppercase small fw-bold tracking-wider text-muted mb-2">How To Use</h6>
+                <p class="description-text">
+                  After cleansing, shake well and dispense a generous amount into your palms or onto a cotton pad. Gently pat onto the face and neck until fully absorbed.
+                </p>
+              </div>
+
+              <button class="btn btn-dark rounded-0 w-100 py-2.5 text-uppercase add-to-cart-btn" data-id="toner-ceramide-24"
+                data-name="Ceramide Milky Rice Toner" data-price="28.00">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+
+  </div>
+  <!--Probiotic Skin Barrier Cream-->
+  <div class="modal fade" id="MoisturizerQuickViewModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content rounded-0 border-0 shadow quickview-content">
+
+        <button type="button" class="btn-close custom-close-btn" data-bs-dismiss="modal" aria-label="Close"></button>
+
+        <div class="modal-body p-0">
+          <div class="row g-0">
+
+            <div class="col-md-6 bg-light product-img-wrapper">
+              <img src="./img/image/motirisure-1.jpg" class="quickview-img" alt="Probiotic Skin Barrier Cream">
+            </div>
+
+            <div class="col-md-6 d-flex flex-column justify-content-center p-4 p-lg-5">
+
+              <h3 class="product-title font-serif fw-bold mb-1">Probiotic Skin Barrier Cream</h3>
+
+              <div class="product-rating mb-3">
+                <span class="fw-bold product-price-text">$42.00</span>
+                <div class="text-warning small rating-stars">
+                  <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i
+                    class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i>
+                </div>
+                <span class="text-muted small ms-2">(76 reviews)</span>
+              </div>
+
+              <div class="product-about mb-4">
+                <h6 class="text-uppercase small fw-bold tracking-wider text-muted mb-2">About Product</h6>
+                <p class="description-text">
+                  It utilizes a powerful blend of probiotics to support your skin's natural microbiome. This velvety cream strengthens a compromised skin barrier, seals in long-lasting hydration, and shields against environmental stressors for a healthy, bouncy, and resilient complexion.</p>
+              </div>
+
+              <div class="product-how-to mb-4">
+                <h6 class="text-uppercase small fw-bold tracking-wider text-muted mb-2">How To Use</h6>
+                <p class="description-text">
+                  Smooth a dime-sized amount evenly over your face and neck as the final moisturizing step in your routine (or right before sunscreen in the morning).</p>
+              </div>
+
+              <button class="btn btn-dark rounded-0 w-100 py-2.5 text-uppercase add-to-cart-btn" data-id="moisturizer-probiotic-42"
+                data-name="Probiotic Skin Barrier Cream" data-price="42.00">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+
+  </div>
+  <!--Solar Barrier Veil SPF 50+-->
+  <div class="modal fade" id="SunscreenQuickViewModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content rounded-0 border-0 shadow quickview-content">
+
+        <button type="button" class="btn-close custom-close-btn" data-bs-dismiss="modal" aria-label="Close"></button>
+
+        <div class="modal-body p-0">
+          <div class="row g-0">
+
+            <div class="col-md-6 bg-light product-img-wrapper">
+              <img src="./img/image/sunscreen-1.jpg" class="quickview-img" alt="Solar Barrier Veil SPF 50+">
+            </div>
+
+            <div class="col-md-6 d-flex flex-column justify-content-center p-4 p-lg-5">
+
+              <h3 class="product-title font-serif fw-bold mb-1">Solar Barrier Veil SPF 50+</h3>
+
+              <div class="product-rating mb-3">
+                <span class="fw-bold product-price-text">$35.00</span>
+                <div class="text-warning small rating-stars">
+                  <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i
+                    class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i>
+                </div>
+                <span class="text-muted small ms-2">(54 reviews)</span>
+              </div>
+
+              <div class="product-about mb-4">
+                <h6 class="text-uppercase small fw-bold tracking-wider text-muted mb-2">About Product</h6>
+                <p class="description-text">
+                  Defend your skin with a weightless, invisible shield.It provides broad-spectrum protection against UVA and UVB rays while being lightweight and non-comedogenic.</p>
+              </div>
+
+              <div class="product-how-to mb-4">
+                <h6 class="text-uppercase small fw-bold tracking-wider text-muted mb-2">How To Use</h6>
+                <p class="description-text">
+                  Apply generously and evenly to the face and neck as the final step of your morning skincare routine, at least 15 minutes before sun exposure.</p>
+              </div>
+
+              <button class="btn btn-dark rounded-0 w-100 py-2.5 text-uppercase add-to-cart-btn" data-id="sunscreen-solar-barrier-35"
+                data-name="Solar Barrier Veil SPF 50+" data-price="35.00">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+
+  </div>
+  <!--Deep Velvet Ozone Mask-->
+  <div class="modal fade" id="DeepMaskQuickViewModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content rounded-0 border-0 shadow quickview-content">
+
+        <button type="button" class="btn-close custom-close-btn" data-bs-dismiss="modal" aria-label="Close"></button>
+
+        <div class="modal-body p-0">
+          <div class="row g-0">
+
+            <div class="col-md-6 bg-light product-img-wrapper">
+              <img src="./img/image/Deep-Mask.jpg" class="quickview-img" alt="Deep Velvet Ozone Mask">
+            </div>
+
+            <div class="col-md-6 d-flex flex-column justify-content-center p-4 p-lg-5">
+
+              <h3 class="product-title font-serif fw-bold mb-1">Deep Velvet Ozone Mask</h3>
+
+              <div class="product-rating mb-3">
+                <span class="fw-bold product-price-text">$23.00</span>
+                <div class="text-warning small rating-stars">
+                  <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i
+                    class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i>
+                </div>
+                <span class="text-muted small ms-2">(85 reviews)</span>
+              </div>
+
+              <div class="product-about mb-4">
+                <h6 class="text-uppercase small fw-bold tracking-wider text-muted mb-2">About Product</h6>
+                <p class="description-text">
+                  An indulgent nighttime reset for stressed-out skin. is an intensive treatment that works overnight to revive fatigued skin. It delivers a burst of oxygenating and deeply nourishing nutrients, working to smooth fine lines, plums lines, and combat dullness while you sleep.</p>
+              </div>
+
+              <div class="product-how-to mb-4">
+                <h6 class="text-uppercase small fw-bold tracking-wider text-muted mb-2">How To Use</h6>
+                <p class="description-text">
+                  Once or twice a week, apply an even layer to clean skin, avoiding the immediate eye area. Leave on for 10-15 minutes and rinse with warm water, or use a thin layer overnight as a sleeping mask for ultimate recovery.</p>
+              </div>
+
+              <button class="btn btn-dark rounded-0 w-100 py-2.5 text-uppercase add-to-cart-btn" data-id="deep-mask-ozone-23"
+                data-name="Deep Velvet Ozone Mask" data-price="23.00">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+
+  </div>
+  <!--Purifying Gel-to-Water Shampoo-->
+  <div class="modal fade" id="GelShampooQuickViewModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content rounded-0 border-0 shadow quickview-content">
+
+        <button type="button" class="btn-close custom-close-btn" data-bs-dismiss="modal" aria-label="Close"></button>
+
+        <div class="modal-body p-0">
+          <div class="row g-0">
+
+            <div class="col-md-6 bg-light product-img-wrapper">
+              <img src="./img/image/diary-shampoo.jpg" class="quickview-img" alt="Purifying Gel-to-Water Shampoo">
+            </div>
+
+            <div class="col-md-6 d-flex flex-column justify-content-center p-4 p-lg-5">
+
+              <h3 class="product-title font-serif fw-bold mb-1">Purifying Gel-to-Water Shampoo</h3>
+
+              <div class="product-rating mb-3">
+                <span class="fw-bold product-price-text">$30.00</span>
+                <div class="text-warning small rating-stars">
+                  <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i
+                    class="bi bi-star-fill"></i> <i class="bi bi-star-half"></i>
+                </div>
+                <span class="text-muted small ms-2">(76 reviews)</span>
+              </div>
+              <div class="product-about mb-4">
+                <h6 class="text-uppercase small fw-bold tracking-wider text-muted mb-2">About Product</h6>
+                <p class="description-text">
+                  A refreshing gel-to-water shampoo that purifies the scalp and hair without stripping away natural oils. It gently cleanses while infusing strands with nourishing botanical extracts, leaving your hair feeling clean, balanced, and revitalized.</p>
+              </div>
+              <div class="product-how-to mb-4">
+                <h6 class="text-uppercase small fw-bold tracking-wider text-muted mb-2">How To Use</h6>
+                <p class="description-text">
+                  Dispense a generous amount into your palms. Apply directly to wet hair and massage into the scalp, watching the gel seamlessly transition into a light lather. Rinse thoroughly with warm water.</p>
+              </div>
+
+              <button class="btn btn-dark rounded-0 w-100 py-2.5 text-uppercase add-to-cart-btn" data-id="purifying-gel-to-water-shampoo-30"
+                data-name="Purifying Gel-to-Water Shampoo" data-price="30.00">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+  <!--Mineral Rich Daily Conditioner-->
+  <div class="modal fade" id="GelConditionerQuickViewModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content rounded-0 border-0 shadow quickview-content">
+
+        <button type="button" class="btn-close custom-close-btn" data-bs-dismiss="modal" aria-label="Close"></button>
+
+        <div class="modal-body p-0">
+          <div class="row g-0">
+
+            <div class="col-md-6 bg-light product-img-wrapper">
+              <img src="./img/image/diary-conditioner.jpg" class="quickview-img" alt="Mineral Rich Daily Conditioner">
+            </div>
+
+            <div class="col-md-6 d-flex flex-column justify-content-center p-4 p-lg-5">
+
+              <h3 class="product-title font-serif fw-bold mb-1">Mineral Rich Daily Conditioner</h3>
+
+              <div class="product-rating mb-3">
+                <span class="fw-bold product-price-text">$37.00</span>
+                <div class="text-warning small rating-stars">
+                  <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i
+                    class="bi bi-star-fill"></i> <i class="bi bi-star-half"></i>
+                </div>
+                <span class="text-muted small ms-2">(89 reviews)</span>
+              </div>
+              <div class="product-about mb-4">
+                <h6 class="text-uppercase small fw-bold tracking-wider text-muted mb-2">About Product</h6>
+                <p class="description-text">
+                  Infuse your daily routine with essential nutrients. It is formulated to weightlessly detangle, smooth, and fortify every strand. Packed with vital minerals, it seals in moisture, tames frizz, and leaves your hair with a luminous, healthy-looking shine day after day.</p>
+              </div>
+              <div class="product-how-to mb-4">
+                <h6 class="text-uppercase small fw-bold tracking-wider text-muted mb-2">How To Use</h6>
+                <p class="description-text">
+                  After shampooing, apply from mid-lengths to ends. Leave on for 2-3 minutes to allow the mineral blend to penetrate, then rinse thoroughly.</p>
+              </div>
+
+              <button class="btn btn-dark rounded-0 w-100 py-2.5 text-uppercase add-to-cart-btn" data-id="mineral-rich-daily-conditioner-37"
+                data-name="Mineral Rich Daily Conditioner" data-price="37.00">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+  <!--Nourishing Shampoo-->
+  <div class="modal fade" id="ShampooQuickViewModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content rounded-0 border-0 shadow quickview-content">
+
+        <button type="button" class="btn-close custom-close-btn" data-bs-dismiss="modal" aria-label="Close"></button>
+
+        <div class="modal-body p-0">
+          <div class="row g-0">
+
+            <div class="col-md-6 bg-light product-img-wrapper">
+              <img src="./img/image/shampoo-1.jpg" class="quickview-img" alt="">
+            </div>
+
+            <div class="col-md-6 d-flex flex-column justify-content-center p-4 p-lg-5">
+
+              <h3 class="product-title font-serif fw-bold mb-1">Nourishing Shampoo</h3>
+
+              <div class="product-rating mb-3">
+                <span class="fw-bold product-price-text">$25.00</span>
+                <div class="text-warning small rating-stars">
+                  <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i
+                    class="bi bi-star-fill"></i> <i class="bi bi-star-half"></i>
+                </div>
+                <span class="text-muted small ms-2">(67 reviews)</span>
+              </div>
+              <div class="product-about mb-4">
+                <h6 class="text-uppercase small fw-bold tracking-wider text-muted mb-2">About Product</h6>
+                <p class="description-text">
+                  Wrapped in a beautifully textured ceramic-style bottle, this nourishing shampoo delivers deep hydration and essential nutrients to your hair and scalp.</p>
+              </div>
+              <div class="product-how-to mb-4">
+                <h6 class="text-uppercase small fw-bold tracking-wider text-muted mb-2">How To Use</h6>
+                <p class="description-text">
+                 Smooth evenly through clean, damp hair, focusing on the most damaged areas or ends. Leave on for 3-5 minutes for an extra dose of nourishment, then rinse well.</p>
+              </div>
+
+              <button class="btn btn-dark rounded-0 w-100 py-2.5 text-uppercase add-to-cart-btn" data-id="nourishing-shampoo-25"
+                data-name="Nourishing Shampoo" data-price="25.00">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+<!--Nourishing Conditioner-->
+<div class="modal fade" id="ConditionerQuickViewModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content rounded-0 border-0 shadow quickview-content">
+
+        <button type="button" class="btn-close custom-close-btn" data-bs-dismiss="modal" aria-label="Close"></button>
+
+        <div class="modal-body p-0">
+          <div class="row g-0">
+
+            <div class="col-md-6 bg-light product-img-wrapper">
+              <img src="./img/image/conditioner-1.jpg" class="quickview-img" alt="">
+            </div>
+
+            <div class="col-md-6 d-flex flex-column justify-content-center p-4 p-lg-5">
+
+              <h3 class="product-title font-serif fw-bold mb-1">Nourishing Conditioner</h3>
+
+              <div class="product-rating mb-3">
+                <span class="fw-bold product-price-text">$27.00</span>
+                <div class="text-warning small rating-stars">
+                  <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i
+                    class="bi bi-star-fill"></i> <i class="bi bi-star-half"></i>
+                </div>
+                <span class="text-muted small ms-2">(102 reviews)</span>
+              </div>
+              <div class="product-about mb-4">
+                <h6 class="text-uppercase small fw-bold tracking-wider text-muted mb-2">About Product</h6>
+                <p class="description-text">
+                  The ultimate companion to our nourishing wash, this conditioner provides intense moisture and improves manageability.</p>
+              </div>
+              <div class="product-how-to mb-4">
+                <h6 class="text-uppercase small fw-bold tracking-wider text-muted mb-2">How To Use</h6>
+                <p class="description-text">
+                 Smooth evenly through clean, damp hair, focusing on the most damaged areas or ends. Leave on for 3–5 minutes for an extra dose of nourishment, then rinse well.</p>
+              </div>
+
+              <button class="btn btn-dark rounded-0 w-100 py-2.5 text-uppercase add-to-cart-btn" data-id="nourishing-conditioner-25"
+                data-name="Nourishing Conditioner" data-price="27.00">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+  <!--Nourishing Hair Mask-->
+  <div class="modal fade" id="hairMaskQuickViewModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content rounded-0 border-0 shadow quickview-content">
+
+        <button type="button" class="btn-close custom-close-btn" data-bs-dismiss="modal" aria-label="Close"></button>
+
+        <div class="modal-body p-0">
+          <div class="row g-0">
+
+            <div class="col-md-6 bg-light product-img-wrapper">
+              <img src="./img/image/hair-mask-1.jpg" class="quickview-img" alt="">
+            </div>
+
+            <div class="col-md-6 d-flex flex-column justify-content-center p-4 p-lg-5">
+
+              <h3 class="product-title font-serif fw-bold mb-1">Nourishing Hair Mask</h3>
+
+              <div class="product-rating mb-3">
+                <span class="fw-bold product-price-text">$27.00</span>
+                <div class="text-warning small rating-stars">
+                  <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i
+                    class="bi bi-star-fill"></i> <i class="bi bi-star-half"></i>
+                </div>
+                <span class="text-muted small ms-2">(102 reviews)</span>
+              </div>
+              <div class="product-about mb-4">
+                <h6 class="text-uppercase small fw-bold tracking-wider text-muted mb-2">About Product</h6>
+                <p class="description-text">
+                  When your hair needs a little extra love, our nourishing hair mask delivers deep hydration and repair.</p>
+              </div>
+              <div class="product-how-to mb-4">
+                <h6 class="text-uppercase small fw-bold tracking-wider text-muted mb-2">How To Use</h6>
+                <p class="description-text">
+                 Once or twice a week, apply a generous amount to clean, damp hair after shampooing. Comb through to distribute evenly. Leave on for 5-10 minutes, then rinse thoroughly with cool water to lock in brilliant shine.</p>
+              </div>
+
+              <button class="btn btn-dark rounded-0 w-100 py-2.5 text-uppercase add-to-cart-btn" data-id="nourishing-hair-mask-25"
+                data-name="Nourishing Hair Mask" data-price="27.00">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+  <!--Scalp & Root Treatment (Serum)-->
+  <div class="modal fade" id="HairserumQuickViewModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content rounded-0 border-0 shadow quickview-content">
+
+        <button type="button" class="btn-close custom-close-btn" data-bs-dismiss="modal" aria-label="Close"></button>
+
+        <div class="modal-body p-0">
+          <div class="row g-0">
+
+            <div class="col-md-6 bg-light product-img-wrapper">
+              <img src="./img/image/hair-treament-serum.jpg" class="quickview-img" alt="">
+            </div>
+
+            <div class="col-md-6 d-flex flex-column justify-content-center p-4 p-lg-5">
+
+              <h3 class="product-title font-serif fw-bold mb-1">Nourishing Hair Serum</h3>
+
+              <div class="product-rating mb-3">
+                <span class="fw-bold product-price-text">$18.00</span>
+                <div class="text-warning small rating-stars">
+                  <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i class="bi bi-star-fill"></i> <i
+                    class="bi bi-star-fill"></i> <i class="bi bi-star-half"></i>
+                </div>
+                <span class="text-muted small ms-2">(232 reviews)</span>
+              </div>
+              <div class="product-about mb-4">
+                <h6 class="text-uppercase small fw-bold tracking-wider text-muted mb-2">About Product</h6>
+                <p class="description-text">
+                  Healthy hair starts at the root. It is a lightweight, fast-absorbing elixir designed to balance and soothe your scalp environment. By targeting the follicles directly, it stimulates healthy hair growth, reduces irritation, and ensures your hair grows in stronger and more resilient.</p>
+              </div>
+              <div class="product-how-to mb-4">
+                <h6 class="text-uppercase small fw-bold tracking-wider text-muted mb-2">How To Use</h6>
+                <p class="description-text">
+                 Using the dropper, apply a few drops directly onto a clean, dry or towel-dried scalp. Gently massage into the roots with your fingertips. Do not rinse out. Style your hair as usual.</p>
+              </div>
+
+              <button class="btn btn-dark rounded-0 w-100 py-2.5 text-uppercase add-to-cart-btn" data-id="nourishing-hair-serum-18"
+                data-name="Nourishing Hair Serum" data-price="18.00">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+  <!--Favorite Offcanvas-->
+  <div class="offcanvas offcanvas-end custom-fav-offcanvas" tabindex="-1" id="FavoriteOffcanvas"
+    aria-labelledby="FavoriteOffcanvasLabel">
+    <div class="offcanvas-header border-bottom">
+      <h5 class="offcanvas-title fw-bold text-uppercase font-serif" id="FavoriteOffcanvasLabel">My Wishlist</h5>
+      <button type="button" class="btn-close custom-close-btn" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+
+    <div class="offcanvas-body p-4" id="fav-items-container">
+      <p class="text-muted text-center my-4">Your wishlist is currently empty.</p>
+    </div>
+  </div>
+  <!---->
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
